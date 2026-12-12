@@ -16,5 +16,3 @@ Run the installer and enjoy.
 
 * figamin's [toheart-pse-tools](https://github.com/figamin/toheart-pse-tools) repository for the tooling and initial reverse engineering work.
 * icey9527's [VNLocalization](https://github.com/icey9527/VNLocalization/tree/main) repository for a more updated toolset and documentation.
-
-Thorough licensing information is included in the [LICENSES](LICENSES.txt) file.
